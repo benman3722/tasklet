@@ -21027,17 +21027,48 @@
       "foundOn": "2026-12-20",
       "type": "reminder",
       "ackId": "du-dec20-monday-parcel",
-      "text": "New Amazon order placed SAT DEC19 is expected MON DEC21 at the Chicago home. Check tracking/receipt and arrange package coverage before the DEC25 Italy departure; “arriving Monday” is an estimate, not proof of shipment/delivery. This is separate from the DEC24 Subscribe & Save delivery and canceled nib order; no duplicate purchase or order change made. Product/order identifiers omitted.",
+      "text": "PACKAGE COVERAGE before Italy: the Dec19 order AND a separate Dec20 order are each estimated MON DEC21; a third Dec20 order is estimated TUE DEC22 at the Chicago home. Check tracking/receipt for all three and arrange coverage before DEC25 departure. These are separate from DEC24 Subscribe & Save and the canceled nib order. Estimates are NOT shipment/delivery proof; no order change or duplicate purchase made. Product/order identifiers omitted.",
       "source": "Ordered 1 item: Health Care",
       "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28fae953e2006a",
       "relatedEvent": "",
       "expiryPolicy": "keep",
-      "expiryBasis": "Dec19 order confirmation estimates Monday Dec21; receipt/delivery follow-up remains unresolved until verified rather than expiring on estimate.",
+      "expiryBasis": "Three distinct order confirmations estimate Dec21/Dec22; actual delivery/receipt remains unresolved, so no automatic expiry on estimates.",
       "actionDates": [
         "2026-12-21",
+        "2026-12-22",
         "2026-12-25"
       ],
-      "carriedFrom": "dailyUpdates"
+      "carriedFrom": "dailyUpdates",
+      "history": [
+        {
+          "foundOn": "2026-12-20",
+          "type": "reminder",
+          "ackId": "du-dec20-monday-parcel",
+          "text": "New Amazon order placed SAT DEC19 is expected MON DEC21 at the Chicago home. Check tracking/receipt and arrange package coverage before the DEC25 Italy departure; “arriving Monday” is an estimate, not proof of shipment/delivery. This is separate from the DEC24 Subscribe & Save delivery and canceled nib order; no duplicate purchase or order change made. Product/order identifiers omitted.",
+          "source": "Ordered 1 item: Health Care",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28fae953e2006a",
+          "relatedEvent": "",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Dec19 order confirmation estimates Monday Dec21; receipt/delivery follow-up remains unresolved until verified rather than expiring on estimate.",
+          "actionDates": [
+            "2026-12-21",
+            "2026-12-25"
+          ],
+          "carriedFrom": "dailyUpdates"
+        }
+      ],
+      "sources": [
+        {
+          "source": "Ordered 1 item: Automotive",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29430dc3ff635e",
+          "messageId": "1a29430dc3ff635e"
+        },
+        {
+          "source": "Ordered 1 item: Household Supplies",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29648d85dbf65f",
+          "messageId": "1a29648d85dbf65f"
+        }
+      ]
     },
     {
       "foundOn": "2026-12-18",
@@ -22852,7 +22883,33 @@
       ]
     }
   ],
-  "dailyUpdates": [],
+  "dailyUpdates": [
+    {
+      "foundOn": "2026-12-21",
+      "type": "reminder",
+      "ackId": "du-dec21-ben-1115",
+      "text": "TODAY MON DEC21: provider reminder confirms Ben appointment at 11:15am CENTRAL, absent from all seven fresh calendars. Verify location/format and end time; the message does not supply them. If Ben is joining the family MSI outing (11am,9:30am–2pm hold on Sabina’s calendar), arrange coverage or clarify attendance rather than assume both work. [Add to Calendar — date-only placeholder; enter verified duration](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ben+appointment+%E2%80%94+verify+11%3A15am+Central&dates=20261221%2F20261222&ctz=America%2FChicago&details=Provider+reminder+states+Dec21+at+11%3A15am+America%2FChicago.+Duration%2C+location+and+format+not+supplied.+This+is+a+DATE-ONLY+placeholder%2C+NOT+an+all-day+appointment.+Confirm+end+time+before+saving+a+timed+event.+Source%3A+https%3A%2F%2Fmail.google.com%2Fmail%2Fu%2F%3Fauthuser%3Dben.schmuck%2540gmail.com%23all%2F1a2949785d2db388). No calendar entry or cancellation made.",
+      "source": "Appointment Reminder",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2949785d2db388",
+      "relatedEvent": "",
+      "expiryPolicy": "dated",
+      "expiryBasis": "Provider reminder explicitly dates appointment Dec21; inclusive Chicago date.",
+      "expiresOn": "2026-12-21",
+      "eventStartDate": "2026-12-21",
+      "eventEndDate": "2026-12-21"
+    },
+    {
+      "foundOn": "2026-12-21",
+      "type": "reminder",
+      "ackId": "du-dec21-george-model-changes",
+      "text": "NONURGENT personal follow-up: George requests two sweep-hub model changes—enlarge the hole from 1 1/8 in to 1 9/64 in, and reduce the space between wedges to 3/8 in. Acknowledge/plan the revision when convenient; no due date, redesign or delivery commitment was supplied.",
+      "source": "Personal email (no subject)",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2723a96d903c59",
+      "relatedEvent": "",
+      "expiryPolicy": "keep",
+      "expiryBasis": "Explicit original message; unresolved action has no supported terminal cutoff."
+    }
+  ],
   "packingLists": [],
   "whatToBring": [],
   "coverage": {
@@ -23957,7 +24014,7 @@
     ]
   },
   "sourceCoverageNotice": "Fresh Dec21 weekly snapshot: eight calendars,40 fully paginated queries of≤14days,through Feb21 inclusive;25 school/newsletter full bodies,60day linked Drive discovery,focused linked-page/attachment text review. Broad event/social mail was relevance-filtered,not exhaustively inspected. Weekly dailyUpdates reset as requested by moving all82 original rows into normal intel/history with their identities; expiry is archival,not Done. Holiday recurrences are unconfirmed. No SMS attempt or email.",
-  "lastRefreshedAt": "2026-12-21T07:12:57-06:00",
+  "lastRefreshedAt": "2026-12-21T07:22:46-06:00",
   "pageMaintainedAt": "2026-12-21T07:12:57-06:00",
   "lifecycleVersion": 1,
   "sourceHistory": [
