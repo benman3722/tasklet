@@ -21000,17 +21000,18 @@
       "foundOn": "2026-12-20",
       "type": "schedule-change",
       "ackId": "du-dec20-dec23-emily-hold",
-      "text": "WED Dec23 “Dom and Emily” 2–3pm calendar hold follows Dominic’s confirmed NOON Becca visit. Confirm Emily’s purpose, location/format and whether it replaces any tutoring. Teams boilerplate alone is not provider confirmation. TODAY’s 9am Emily/Tia reminder still matters; Dec26/Jan2 have not been canceled or credited.",
+      "text": "WED DEC23 “Dom and Emily”2–3pm hold follows Dominic’s confirmed NOON Becca visit. A JAN4 noon “Dom and Emily” hold also appears. Confirm purpose, location/format and whether either replaces tutoring; calendar labels/Teams boilerplate are not provider confirmation. Dec21 contact reminder has elapsed, but Dec26/Jan2 cancellation or rescheduling remains UNCONFIRMED: contact Emily/Tia, get acknowledgment before Dec25 noon/Jan1 noon Central24h deadlines. No cancellation, replacement or credit established.",
       "source": "Fresh Sabina calendar — Dom and Emily",
       "sourceLink": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4Z3MzOGhoajYwcjM2aDlqNzEzNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnOGwyazZnOW84Y3NqZ2MxcDZrcDRhZDlrNjkxNGFkaTI4Y28zNmM5aDhsMTRhZTFwODRyMCBzYWJpbmEuZmVycmFyYW11bGxpbkBt",
       "relatedEvent": "",
       "expiryPolicy": "keep",
-      "expiryBasis": "Fresh Dec20 calendar introduces Dec23 2–3pm hold but provider identity/purpose/location and relation to holiday cancellations remain unconfirmed.",
+      "expiryBasis": "Latest explicit email/calendar evidence; unresolved coordination or follow-up remains actionable.",
       "actionDates": [
-        "2026-12-21",
         "2026-12-23",
-        "2026-12-26",
-        "2027-01-02"
+        "2026-12-25",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-04"
       ],
       "carriedFrom": "dailyUpdates",
       "history": [
@@ -21019,23 +21020,43 @@
           "text": "NEW calendar hold WED DEC23: “Dom and Emily”2–3pm on Sabina’s calendar, after Dominic’s confirmed NOON Becca in-person visit. Verify with Emily/Test Prep Chicago whether this is replacement tutoring and confirm location/format and transport; the generic Teams block alone does not prove virtual delivery. No matching provider confirmation found. Do not assume it cancels/credits Dec26 or Jan2; tomorrow’s9am reminder to contact Emily/Tia still matters. No calendar edit or cancellation made. Albert’s4pm Katrina session is separate.",
           "sourceLink": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4Z3MzOGhoajYwcjM2aDlqNzEzNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnOGwyazZnOW84Y3NqZ2MxcDZrcDRhZDlrNjkxNGFkaTI4Y28zNmM5aDhsMTRhZTFwODRyMCBzYWJpbmEuZmVycmFyYW11bGxpbkBt",
           "reason": "Weekly source/status review; identity retained."
+        },
+        {
+          "foundOn": "2026-12-20",
+          "type": "schedule-change",
+          "ackId": "du-dec20-dec23-emily-hold",
+          "text": "WED Dec23 “Dom and Emily” 2–3pm calendar hold follows Dominic’s confirmed NOON Becca visit. Confirm Emily’s purpose, location/format and whether it replaces any tutoring. Teams boilerplate alone is not provider confirmation. TODAY’s 9am Emily/Tia reminder still matters; Dec26/Jan2 have not been canceled or credited.",
+          "source": "Fresh Sabina calendar — Dom and Emily",
+          "sourceLink": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4Z3MzOGhoajYwcjM2aDlqNzEzNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnOGwyazZnOW84Y3NqZ2MxcDZrcDRhZDlrNjkxNGFkaTI4Y28zNmM5aDhsMTRhZTFwODRyMCBzYWJpbmEuZmVycmFyYW11bGxpbkBt",
+          "relatedEvent": "",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Fresh Dec20 calendar introduces Dec23 2–3pm hold but provider identity/purpose/location and relation to holiday cancellations remain unconfirmed.",
+          "actionDates": [
+            "2026-12-21",
+            "2026-12-23",
+            "2026-12-26",
+            "2027-01-02"
+          ],
+          "carriedFrom": "dailyUpdates",
+          "updatedOn": "2026-12-21"
         }
       ],
-      "updatedOn": "2026-12-21"
+      "updatedOn": "2026-12-21",
+      "sources": []
     },
     {
       "foundOn": "2026-12-20",
       "type": "reminder",
       "ackId": "du-dec20-monday-parcel",
-      "text": "PACKAGE COVERAGE before Italy: the Dec19 order AND a separate Dec20 order are each estimated MON DEC21; a third Dec20 order is estimated TUE DEC22 at the Chicago home. Check tracking/receipt for all three and arrange coverage before DEC25 departure. These are separate from DEC24 Subscribe & Save and the canceled nib order. Estimates are NOT shipment/delivery proof; no order change or duplicate purchase made. Product/order identifiers omitted.",
+      "text": "PACKAGE COVERAGE before ItalyDEC25: two distinct parcels—household supplies and NEW3D-printing supplies—are now SHIPPED and estimated TODAY TUE DEC22. Earlier Dec19/Dec20 orders had Dec21 estimates; their actual receipts remain unverified. Check tracking/receipt for all FOUR distinct orders and separate DEC24 Subscribe & Save. CORRECTION: the household order was always estimatedDec22, not a secondDec21 parcel. Shipment is NOT delivery proof; arrange receipt while away. Identifiers omitted.",
       "source": "Ordered 1 item: Health Care",
       "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28fae953e2006a",
       "relatedEvent": "",
       "expiryPolicy": "keep",
-      "expiryBasis": "Three distinct order confirmations estimate Dec21/Dec22; actual delivery/receipt remains unresolved, so no automatic expiry on estimates.",
+      "expiryBasis": "Latest explicit email/calendar evidence; unresolved coordination or follow-up remains actionable.",
       "actionDates": [
-        "2026-12-21",
         "2026-12-22",
+        "2026-12-24",
         "2026-12-25"
       ],
       "carriedFrom": "dailyUpdates",
@@ -21055,6 +21076,35 @@
             "2026-12-25"
           ],
           "carriedFrom": "dailyUpdates"
+        },
+        {
+          "foundOn": "2026-12-20",
+          "type": "reminder",
+          "ackId": "du-dec20-monday-parcel",
+          "text": "PACKAGE COVERAGE before Italy: the Dec19 order AND a separate Dec20 order are each estimated MON DEC21; a third Dec20 order is estimated TUE DEC22 at the Chicago home. Check tracking/receipt for all three and arrange coverage before DEC25 departure. These are separate from DEC24 Subscribe & Save and the canceled nib order. Estimates are NOT shipment/delivery proof; no order change or duplicate purchase made. Product/order identifiers omitted.",
+          "source": "Ordered 1 item: Health Care",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28fae953e2006a",
+          "relatedEvent": "",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Three distinct order confirmations estimate Dec21/Dec22; actual delivery/receipt remains unresolved, so no automatic expiry on estimates.",
+          "actionDates": [
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-25"
+          ],
+          "carriedFrom": "dailyUpdates",
+          "sources": [
+            {
+              "source": "Ordered 1 item: Automotive",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29430dc3ff635e",
+              "messageId": "1a29430dc3ff635e"
+            },
+            {
+              "source": "Ordered 1 item: Household Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29648d85dbf65f",
+              "messageId": "1a29648d85dbf65f"
+            }
+          ]
         }
       ],
       "sources": [
@@ -21067,6 +21117,21 @@
           "source": "Ordered 1 item: Household Supplies",
           "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29648d85dbf65f",
           "messageId": "1a29648d85dbf65f"
+        },
+        {
+          "source": "Ordered 1 item: 3D Printing Supplies",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a299093d199e412",
+          "messageId": "1a299093d199e412"
+        },
+        {
+          "source": "Shipped 1 item: 3D Printing Supplies",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a8b09136da41",
+          "messageId": "1a29a8b09136da41"
+        },
+        {
+          "source": "Shipped 1 item: Household Supplies",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a5ecccb2f2e4",
+          "messageId": "1a29a5ecccb2f2e4"
         }
       ]
     },
@@ -21219,12 +21284,12 @@
       "foundOn": "2026-12-09",
       "type": "reminder",
       "ackId": "du-dec09-couples-docs",
-      "text": "TUE DEC22 Ben & Sabina couples therapy is confirmed IN PERSON at1pm CST,47 W Polk St Ste325. Latest provider ICS ends1:50pm; Sabina holds1–2pm, so retain buffer/travel. A new reminder again requests the same six documents—check/complete them in the normal portal before this appointment; completion is not established. This supersedes the elapsed Dec18 virtual-session timing, not proof that paperwork is done. Do not share one-time portal links.",
+      "text": "TODAY TUE DEC22: Ben & Sabina couples therapy1pm CST IN PERSON,47 W Polk St Ste325; existing1–2pm hold includes the previously verified1:50pm provider end and buffer. Latest reminder again says SIX documents remain: Treatment Review/Goals/Intentions, Expressing Needs and Feelings, DPA, Window of Tolerance, Science-of-Trust, and boundaries handout. Check/complete in the normal portal BEFORE1pm; completion is not established. Do not share one-time sign-in links.",
       "source": "Appointment Reminder for Tuesday, December 22nd with Chelsey Daval",
       "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28a41f252e2edf",
       "relatedEvent": "Couples therapy",
       "expiryPolicy": "keep",
-      "expiryBasis": "Fresh Dec18 provider reminder and ICS establish Dec22 1–1:50pm in-person visit; paperwork remains unresolved until completion verified.",
+      "expiryBasis": "Latest explicit email/calendar evidence; unresolved coordination or follow-up remains actionable.",
       "history": [
         {
           "recordedOn": "2026-12-16",
@@ -21251,13 +21316,41 @@
           "source": "Reminder to complete documents before your appointment with Chelsey Daval",
           "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a284e78220f924a",
           "reason": "Fresh source supersedes prior status; original text/source and identity retained."
+        },
+        {
+          "foundOn": "2026-12-09",
+          "type": "reminder",
+          "ackId": "du-dec09-couples-docs",
+          "text": "TUE DEC22 Ben & Sabina couples therapy is confirmed IN PERSON at1pm CST,47 W Polk St Ste325. Latest provider ICS ends1:50pm; Sabina holds1–2pm, so retain buffer/travel. A new reminder again requests the same six documents—check/complete them in the normal portal before this appointment; completion is not established. This supersedes the elapsed Dec18 virtual-session timing, not proof that paperwork is done. Do not share one-time portal links.",
+          "source": "Appointment Reminder for Tuesday, December 22nd with Chelsey Daval",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28a41f252e2edf",
+          "relatedEvent": "Couples therapy",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Fresh Dec18 provider reminder and ICS establish Dec22 1–1:50pm in-person visit; paperwork remains unresolved until completion verified.",
+          "updatedOn": "2026-12-19",
+          "actionDates": [
+            "2026-12-22"
+          ],
+          "carriedFrom": "dailyUpdates"
         }
       ],
       "updatedOn": "2026-12-19",
       "actionDates": [
         "2026-12-22"
       ],
-      "carriedFrom": "dailyUpdates"
+      "carriedFrom": "dailyUpdates",
+      "sources": [
+        {
+          "source": "Reminder to complete documents before your appointment with Chelsey Daval",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a023e5eaf602",
+          "messageId": "1a29a023e5eaf602"
+        },
+        {
+          "source": "Appointment Reminder for Tuesday, December 22nd with Chelsey Daval",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a0267ae8abfc",
+          "messageId": "1a29a0267ae8abfc"
+        }
+      ]
     },
     {
       "foundOn": "2026-12-09",
@@ -22885,6 +22978,72 @@
   ],
   "dailyUpdates": [
     {
+      "foundOn": "2026-12-22",
+      "type": "schedule-change",
+      "ackId": "du-dec22-simone-hold",
+      "text": "TODAY TUE DEC22: a NEW Dominic–Simone 4–5pm Central hold appears on Sabina’s calendar. Confirm format and coverage; Teams boilerplate is not independent provider confirmation. ⚠️ Sabina’s grocery hold runs3–4:30pm, overlapping the first30 minutes if she must support or transport Dominic. Basketball5:30–6:30pm remains a holiday recurrence, not coach-confirmed; do not assume it is canceled or definite.",
+      "source": "Fresh Sabina calendar",
+      "sourceLink": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4a29qNmNhNjY5MmphZzlvNzRvazhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnOGNzNDRlYTI2dDI0MmhpMTZjcGtjYzFrNnQwajJnYTM2aDEzZ2dxNjY4cTNnaDFtNmtzMCBzYWJpbmEuZmVycmFyYW11bGxpbkBt",
+      "relatedEvent": "Dom - Simone",
+      "expiryPolicy": "dated",
+      "expiresOn": "2026-12-22",
+      "eventStartDate": "2026-12-22",
+      "eventEndDate": "2026-12-22",
+      "expiryBasis": "Fresh calendar hold Dec22; inclusive Chicago date."
+    },
+    {
+      "foundOn": "2026-12-22",
+      "type": "reminder",
+      "ackId": "du-dec22-becca-leave-plan",
+      "text": "Dominic continuity planning: Becca tentatively expects leave APR5 through end of JUNE and offers another Sage therapist or a pause; finalize the plan by MID-FEBRUARY (no exact day specified). Sabina has asked Becca to explore Dominic’s preference with him. Discuss options with Dominic/provider; neither replacement nor pause is chosen. Becca again confirms WED DEC23 NOON IN PERSON.",
+      "source": "News to Share",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a9386b208cf2",
+      "relatedEvent": "",
+      "expiryPolicy": "keep",
+      "expiryBasis": "Explicit source; unresolved action has no supported final resolution date.",
+      "actionDates": [
+        "2027-04-05"
+      ],
+      "sources": [
+        {
+          "source": "Sabina response",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a9386b208cf2",
+          "messageId": "1a29ad419039edbb"
+        }
+      ]
+    },
+    {
+      "foundOn": "2026-12-22",
+      "type": "reminder",
+      "ackId": "du-dec22-kohler-return",
+      "text": "Amazon soap-dispenser RETURN requested: drop off at ANY KOHL’S by MON FEB1,2027. Keep original manufacturer packaging; no shipping box required; show the return QR from the original email. Request confirmation is NOT proof of drop-off or refund. Estimated refund$18.66; verify it posts after return. No additional return or purchase initiated.",
+      "source": "Return request confirmed for KOHLER 74845 Bottle Soap Dispenser",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29b2bd01a0069f",
+      "relatedEvent": "",
+      "expiryPolicy": "keep",
+      "expiryBasis": "Explicit source; unresolved action has no supported final resolution date.",
+      "actionDates": [
+        "2027-02-01"
+      ]
+    },
+    {
+      "foundOn": "2026-12-22",
+      "type": "reminder",
+      "ackId": "du-dec22-vote-mail",
+      "text": "OPTIONAL civic planning: Chicago’s FEB23,2027 election Vote By Mail application is open. If desired, [apply through the Board of Elections](https://chicagoelections.gov/elections/vote-by-mail/469) by FEB18,5pm Central; ballot mailing may startJAN14 and mailed ballots must be postmarked byFEB23. No application or permanent-roster enrollment submitted.",
+      "source": "Apply Online to Vote By Mail – February 23, 2027, Election",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29d69c36f52a26",
+      "relatedEvent": "",
+      "expiryPolicy": "dated",
+      "expiryBasis": "Official election email lists final ballot postmark date Feb23,2027; preserves Jan14 and Feb18 actions.",
+      "actionDates": [
+        "2027-01-14",
+        "2027-02-18",
+        "2027-02-23"
+      ],
+      "expiresOn": "2027-02-23"
+    },
+    {
       "foundOn": "2026-12-21",
       "type": "reminder",
       "ackId": "du-dec21-ben-1115",
@@ -24014,7 +24173,7 @@
     ]
   },
   "sourceCoverageNotice": "Fresh Dec21 weekly snapshot: eight calendars,40 fully paginated queries of≤14days,through Feb21 inclusive;25 school/newsletter full bodies,60day linked Drive discovery,focused linked-page/attachment text review. Broad event/social mail was relevance-filtered,not exhaustively inspected. Weekly dailyUpdates reset as requested by moving all82 original rows into normal intel/history with their identities; expiry is archival,not Done. Holiday recurrences are unconfirmed. No SMS attempt or email.",
-  "lastRefreshedAt": "2026-12-21T07:22:46-06:00",
+  "lastRefreshedAt": "2026-12-22T07:05:47-06:00",
   "pageMaintainedAt": "2026-12-21T07:12:57-06:00",
   "lifecycleVersion": 1,
   "sourceHistory": [
