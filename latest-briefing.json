@@ -20479,14 +20479,39 @@
       "expiryBasis": "Incomplete GoCPS grade upload remains unresolved; Nov 30 is a surfacing date, not a completion/expiry date."
     },
     {
-      "text": "Dominic GoCPS: the fresh 62-day calendar DOES contain Jan 16,2027 RGC/Academic Center test (title 8am; travel hold 7–10:30am). Verify this is the actual reserved test in the portal and confirm exact site. Acceptable grades must arrive at least two weeks before actual testing; the stricter final approval deadline is Dec 18,2026,5pm. Submitted application does not mean grades approved; do not confuse Sunday prep classes with testing.",
+      "text": "CONFIRMED actual GoCPS reservation: Dominic Regional Gifted Center/Academic Center test SAT JAN16,8am CENTRAL at IIT TOWER,10 W35th St. Already on both parents’ calendars as7–10:30am travel hold—NOT7am testing and not Sunday prep. Check portal date/time/site and ticket details before going; the elapsed Dec18 grade deadline is not a new task. Allow up to2h for the visit; one parent/legal guardian must remain in the waiting area. Weekend parking free in B5/B4/C1/C2/A4 South,or paid street parking. ⚠️ Coordinate the adult: Sabina’s Sioux City trip spansJan16; groceries7:15–8:45am,9am reminder and Ben/Albert study10am overlap or press the travel buffer if Ben escorts. Test already calendared; no duplicate created. Rescheduling is limited/not guaranteed—contact GoCPS immediately only if necessary. Ticket-specific sensitive details omitted.",
       "isoDate": "2026-11-30",
       "date": "Nov 30",
       "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a1d0a75e909a4bf",
       "source": "Email / linked source",
       "ackId": "ack-1a7f6c574e",
-      "expiryPolicy": "keep",
-      "expiryBasis": "Portal reservation/site and approval remain unconfirmed; Jan 16 testing is future and Dec 18 is not the last action in this combined item."
+      "expiryPolicy": "dated",
+      "expiryBasis": "New direct GoCPS ticket confirms Jan16 test; seven-calendar targeted Jan16 check establishes existing hold and coverage conflicts.",
+      "history": [
+        {
+          "text": "Dominic GoCPS: the fresh 62-day calendar DOES contain Jan 16,2027 RGC/Academic Center test (title 8am; travel hold 7–10:30am). Verify this is the actual reserved test in the portal and confirm exact site. Acceptable grades must arrive at least two weeks before actual testing; the stricter final approval deadline is Dec 18,2026,5pm. Submitted application does not mean grades approved; do not confuse Sunday prep classes with testing.",
+          "isoDate": "2026-11-30",
+          "date": "Nov 30",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a1d0a75e909a4bf",
+          "source": "Email / linked source",
+          "ackId": "ack-1a7f6c574e",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Portal reservation/site and approval remain unconfirmed; Jan 16 testing is future and Dec 18 is not the last action in this combined item."
+        }
+      ],
+      "expiresOn": "2027-01-16",
+      "eventStartDate": "2027-01-16",
+      "eventEndDate": "2027-01-16",
+      "actionDates": [
+        "2027-01-16"
+      ],
+      "sources": [
+        {
+          "source": "📝 <TESTING INFO> Selective Enrollment Testing coming up soon!",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29f6ef10053dfb",
+          "messageId": "1a29f6ef10053dfb"
+        }
+      ]
     },
     {
       "text": "COMPLETED Dec1: Ben confirmed submitting the Book Fair Financial Form and paying the cash-transactions balance; Jen acknowledged Dec2. Do not repeat submission/payment. Prior seven-day availability rule is historical. Bonus-activity reporting remains a separate, unconfirmed action.",
@@ -21000,12 +21025,12 @@
       "foundOn": "2026-12-20",
       "type": "schedule-change",
       "ackId": "du-dec20-dec23-emily-hold",
-      "text": "WED DEC23 “Dom and Emily”2–3pm hold follows Dominic’s confirmed NOON Becca visit. A JAN4 noon “Dom and Emily” hold also appears. Confirm purpose, location/format and whether either replaces tutoring; calendar labels/Teams boilerplate are not provider confirmation. Dec21 contact reminder has elapsed, but Dec26/Jan2 cancellation or rescheduling remains UNCONFIRMED: contact Emily/Tia, get acknowledgment before Dec25 noon/Jan1 noon Central24h deadlines. No cancellation, replacement or credit established.",
+      "text": "TODAY WED DEC23 “Dom and Emily”2–3pm Central hold follows the existing noon appointment; verify purpose and format. A JAN4 noon hold also appears. Neither calendar label nor Teams boilerplate proves a tutoring replacement, credit or cancellation. Dec26/Jan2 cancellation/rescheduling remains UNCONFIRMED: contact Emily at emilystockhus@gmail.com /720-474-8925 or Tia at tia@testprepchicago.com and obtain acknowledgment before DEC25 NOON /JAN1 NOON Central24h deadlines. The elapsedDec21 contact reminder did not cancel anything. No cancellation or message sent.",
       "source": "Fresh Sabina calendar — Dom and Emily",
       "sourceLink": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4Z3MzOGhoajYwcjM2aDlqNzEzNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnOGwyazZnOW84Y3NqZ2MxcDZrcDRhZDlrNjkxNGFkaTI4Y28zNmM5aDhsMTRhZTFwODRyMCBzYWJpbmEuZmVycmFyYW11bGxpbkBt",
       "relatedEvent": "",
       "expiryPolicy": "keep",
-      "expiryBasis": "Latest explicit email/calendar evidence; unresolved coordination or follow-up remains actionable.",
+      "expiryBasis": "Fresh explicit source; unresolved coordination remains actionable without an invented cutoff.",
       "actionDates": [
         "2026-12-23",
         "2026-12-25",
@@ -21039,6 +21064,27 @@
           ],
           "carriedFrom": "dailyUpdates",
           "updatedOn": "2026-12-21"
+        },
+        {
+          "foundOn": "2026-12-20",
+          "type": "schedule-change",
+          "ackId": "du-dec20-dec23-emily-hold",
+          "text": "WED DEC23 “Dom and Emily”2–3pm hold follows Dominic’s confirmed NOON Becca visit. A JAN4 noon “Dom and Emily” hold also appears. Confirm purpose, location/format and whether either replaces tutoring; calendar labels/Teams boilerplate are not provider confirmation. Dec21 contact reminder has elapsed, but Dec26/Jan2 cancellation or rescheduling remains UNCONFIRMED: contact Emily/Tia, get acknowledgment before Dec25 noon/Jan1 noon Central24h deadlines. No cancellation, replacement or credit established.",
+          "source": "Fresh Sabina calendar — Dom and Emily",
+          "sourceLink": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4Z3MzOGhoajYwcjM2aDlqNzEzNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnOGwyazZnOW84Y3NqZ2MxcDZrcDRhZDlrNjkxNGFkaTI4Y28zNmM5aDhsMTRhZTFwODRyMCBzYWJpbmEuZmVycmFyYW11bGxpbkBt",
+          "relatedEvent": "",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Latest explicit email/calendar evidence; unresolved coordination or follow-up remains actionable.",
+          "actionDates": [
+            "2026-12-23",
+            "2026-12-25",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-04"
+          ],
+          "carriedFrom": "dailyUpdates",
+          "updatedOn": "2026-12-21",
+          "sources": []
         }
       ],
       "updatedOn": "2026-12-21",
@@ -21048,16 +21094,16 @@
       "foundOn": "2026-12-20",
       "type": "reminder",
       "ackId": "du-dec20-monday-parcel",
-      "text": "PACKAGE COVERAGE before ItalyDEC25: two distinct parcels—household supplies and NEW3D-printing supplies—are now SHIPPED and estimated TODAY TUE DEC22. Earlier Dec19/Dec20 orders had Dec21 estimates; their actual receipts remain unverified. Check tracking/receipt for all FOUR distinct orders and separate DEC24 Subscribe & Save. CORRECTION: the household order was always estimatedDec22, not a secondDec21 parcel. Shipment is NOT delivery proof; arrange receipt while away. Identifiers omitted.",
+      "text": "PACKAGE COVERAGE: Amazon now confirms the household-supplies and3D-printing parcels were DELIVERED DEC22 near the front door/porch. Bring them inside/check physical receipt; delivery email is not household acknowledgment. NEW electronic-components order is estimated DEC29 in Chicago,after Italy departureDEC25; arrange local receipt under the revised traveling-party plan. Earlier Dec19/20 orders’ receipts and separateDec24 Subscribe & Save still need checking. No order changed; identifiers/payment details omitted.",
       "source": "Ordered 1 item: Health Care",
       "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28fae953e2006a",
       "relatedEvent": "",
       "expiryPolicy": "keep",
-      "expiryBasis": "Latest explicit email/calendar evidence; unresolved coordination or follow-up remains actionable.",
+      "expiryBasis": "Fresh explicit source; unresolved coordination remains actionable without an invented cutoff.",
       "actionDates": [
-        "2026-12-22",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-29"
       ],
       "carriedFrom": "dailyUpdates",
       "history": [
@@ -21105,6 +21151,50 @@
               "messageId": "1a29648d85dbf65f"
             }
           ]
+        },
+        {
+          "foundOn": "2026-12-20",
+          "type": "reminder",
+          "ackId": "du-dec20-monday-parcel",
+          "text": "PACKAGE COVERAGE before ItalyDEC25: two distinct parcels—household supplies and NEW3D-printing supplies—are now SHIPPED and estimated TODAY TUE DEC22. Earlier Dec19/Dec20 orders had Dec21 estimates; their actual receipts remain unverified. Check tracking/receipt for all FOUR distinct orders and separate DEC24 Subscribe & Save. CORRECTION: the household order was always estimatedDec22, not a secondDec21 parcel. Shipment is NOT delivery proof; arrange receipt while away. Identifiers omitted.",
+          "source": "Ordered 1 item: Health Care",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28fae953e2006a",
+          "relatedEvent": "",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Latest explicit email/calendar evidence; unresolved coordination or follow-up remains actionable.",
+          "actionDates": [
+            "2026-12-22",
+            "2026-12-24",
+            "2026-12-25"
+          ],
+          "carriedFrom": "dailyUpdates",
+          "sources": [
+            {
+              "source": "Ordered 1 item: Automotive",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29430dc3ff635e",
+              "messageId": "1a29430dc3ff635e"
+            },
+            {
+              "source": "Ordered 1 item: Household Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29648d85dbf65f",
+              "messageId": "1a29648d85dbf65f"
+            },
+            {
+              "source": "Ordered 1 item: 3D Printing Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a299093d199e412",
+              "messageId": "1a299093d199e412"
+            },
+            {
+              "source": "Shipped 1 item: 3D Printing Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a8b09136da41",
+              "messageId": "1a29a8b09136da41"
+            },
+            {
+              "source": "Shipped 1 item: Household Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a5ecccb2f2e4",
+              "messageId": "1a29a5ecccb2f2e4"
+            }
+          ]
         }
       ],
       "sources": [
@@ -21132,6 +21222,21 @@
           "source": "Shipped 1 item: Household Supplies",
           "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a5ecccb2f2e4",
           "messageId": "1a29a5ecccb2f2e4"
+        },
+        {
+          "source": "Delivered 1 item: Household Supplies",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29f14538bdf91e",
+          "messageId": "1a29f14538bdf91e"
+        },
+        {
+          "source": "Delivered 1 item: 3D Printing Supplies",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29f1452ef43d12",
+          "messageId": "1a29f1452ef43d12"
+        },
+        {
+          "source": "Ordered 1 item: Electronic Components",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a12bcc8e8371d",
+          "messageId": "1a2a12bcc8e8371d"
         }
       ]
     },
@@ -22978,6 +23083,36 @@
   ],
   "dailyUpdates": [
     {
+      "foundOn": "2026-12-23",
+      "type": "reminder",
+      "ackId": "du-dec23-gocps-results",
+      "text": "GoCPS ticket says Dominic’s exam results will be released with initial selections on FRI MAR12,2027. Check the GoCPS application portal then; an exam reservation is NOT an offer. No result, admission or acceptance action is assumed.",
+      "source": "📝 <TESTING INFO> Selective Enrollment Testing coming up soon!",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29f6ef10053dfb",
+      "relatedEvent": "",
+      "expiryPolicy": "dated",
+      "expiresOn": "2027-03-12",
+      "actionDates": [
+        "2027-03-12"
+      ],
+      "expiryBasis": "Direct GoCPS testing ticket explicitly states results/initial selections March12,2027; inclusive Chicago date."
+    },
+    {
+      "foundOn": "2026-12-23",
+      "type": "reminder",
+      "ackId": "du-dec23-trip-coverage",
+      "text": "ITALY logistics: the latest family email changes the traveling-party plan. Reconfirm who is traveling and who handles Chicago packages, house coverage and airport transport before DEC25 departure; do not assume every family member is away. Check airline/reservation changes privately; no booking, refund or cancellation made.",
+      "source": "Family coordination email",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a9386b208cf2",
+      "relatedEvent": "",
+      "expiryPolicy": "keep",
+      "actionDates": [
+        "2026-12-25",
+        "2026-12-29"
+      ],
+      "expiryBasis": "Latest family correspondence changes travel assumptions; unresolved logistics have no supported terminal cutoff. Private reasons omitted."
+    },
+    {
       "foundOn": "2026-12-22",
       "type": "schedule-change",
       "ackId": "du-dec22-simone-hold",
@@ -22995,12 +23130,12 @@
       "foundOn": "2026-12-22",
       "type": "reminder",
       "ackId": "du-dec22-becca-leave-plan",
-      "text": "Dominic continuity planning: Becca tentatively expects leave APR5 through end of JUNE and offers another Sage therapist or a pause; finalize the plan by MID-FEBRUARY (no exact day specified). Sabina has asked Becca to explore Dominic’s preference with him. Discuss options with Dominic/provider; neither replacement nor pause is chosen. Becca again confirms WED DEC23 NOON IN PERSON.",
+      "text": "Dominic continuity coordination: provider has agreed to discuss the leave plan with him. The tentative APR5–endJUNE leave and MID-FEBRUARY planning target remain; no exact decision day, replacement or pause is confirmed. Discuss the options privately. Existing WED DEC23 NOON visit remains on calendar. Sensitive correspondence details omitted.",
       "source": "News to Share",
       "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a9386b208cf2",
       "relatedEvent": "",
       "expiryPolicy": "keep",
-      "expiryBasis": "Explicit source; unresolved action has no supported final resolution date.",
+      "expiryBasis": "Fresh provider/family reply confirms discussion, not a resolved continuity decision; no supported terminal cutoff.",
       "actionDates": [
         "2027-04-05"
       ],
@@ -23009,6 +23144,39 @@
           "source": "Sabina response",
           "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a9386b208cf2",
           "messageId": "1a29ad419039edbb"
+        },
+        {
+          "source": "Provider coordination reply",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a9386b208cf2",
+          "messageId": "1a29e7699101ba79"
+        },
+        {
+          "source": "Provider coordination reply",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a9386b208cf2",
+          "messageId": "1a29f86046357d28"
+        }
+      ],
+      "history": [
+        {
+          "foundOn": "2026-12-22",
+          "type": "reminder",
+          "ackId": "du-dec22-becca-leave-plan",
+          "text": "Dominic continuity planning: Becca tentatively expects leave APR5 through end of JUNE and offers another Sage therapist or a pause; finalize the plan by MID-FEBRUARY (no exact day specified). Sabina has asked Becca to explore Dominic’s preference with him. Discuss options with Dominic/provider; neither replacement nor pause is chosen. Becca again confirms WED DEC23 NOON IN PERSON.",
+          "source": "News to Share",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a9386b208cf2",
+          "relatedEvent": "",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Explicit source; unresolved action has no supported final resolution date.",
+          "actionDates": [
+            "2027-04-05"
+          ],
+          "sources": [
+            {
+              "source": "Sabina response",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a9386b208cf2",
+              "messageId": "1a29ad419039edbb"
+            }
+          ]
         }
       ]
     },
@@ -24173,7 +24341,7 @@
     ]
   },
   "sourceCoverageNotice": "Fresh Dec21 weekly snapshot: eight calendars,40 fully paginated queries of≤14days,through Feb21 inclusive;25 school/newsletter full bodies,60day linked Drive discovery,focused linked-page/attachment text review. Broad event/social mail was relevance-filtered,not exhaustively inspected. Weekly dailyUpdates reset as requested by moving all82 original rows into normal intel/history with their identities; expiry is archival,not Done. Holiday recurrences are unconfirmed. No SMS attempt or email.",
-  "lastRefreshedAt": "2026-12-22T07:05:47-06:00",
+  "lastRefreshedAt": "2026-12-23T07:06:03-06:00",
   "pageMaintainedAt": "2026-12-21T07:12:57-06:00",
   "lifecycleVersion": 1,
   "sourceHistory": [
