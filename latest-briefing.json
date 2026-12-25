@@ -21025,12 +21025,12 @@
       "foundOn": "2026-12-20",
       "type": "schedule-change",
       "ackId": "du-dec20-dec23-emily-hold",
-      "text": "EMILY cancellation/rescheduling remains UNCONFIRMED for DEC26 and JAN2. Contact Emily at emilystockhus@gmail.com /720-474-8925 or Tia at tia@testprepchicago.com and obtain acknowledgment before TOMORROW FRI DEC25 NOON /FRI JAN1 NOON Central24h deadlines. Today’s fresh calendars still retain both Saturday tutoring holds. The elapsedDec21 contact reminder and Dec23/Jan4 “Dom and Emily” holds do not prove cancellation, replacement or credit. Verify Jan4 noon purpose/format separately. No cancellation, message or payment made.",
+      "text": "URGENT TODAY FRI DEC25: request DEC26 tutoring cancellation/rescheduling and obtain acknowledgment BEFORE NOON CENTRAL under the24h policy. Emily: emilystockhus@gmail.com /720-474-8925; Tia: tia@testprepchicago.com. JAN2 request deadline remains FRI JAN1 NOON Central. Both cancellations remain UNCONFIRMED: fresh seven-calendar review still has Saturday noon–1pm sessions/travel holds, and targeted7day Emily/Tia correspondence search found no acknowledgment. Reminders and Dec23/Jan4 “Dom and Emily” holds are NOT cancellations, replacement or credit. Verify Jan4 purpose separately. No message, cancellation or payment made.",
       "source": "Fresh Sabina calendar — Dom and Emily",
       "sourceLink": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4Z3MzOGhoajYwcjM2aDlqNzEzNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnOGwyazZnOW84Y3NqZ2MxcDZrcDRhZDlrNjkxNGFkaTI4Y28zNmM5aDhsMTRhZTFwODRyMCBzYWJpbmEuZmVycmFyYW11bGxpbkBt",
       "relatedEvent": "",
       "expiryPolicy": "keep",
-      "expiryBasis": "Explicit source; receipt/coordination unresolved with no supported terminal cutoff.",
+      "expiryBasis": "Explicit source and fresh calendars; unresolved coordination/receipt remains open with no supported resolution cutoff.",
       "actionDates": [
         "2026-12-25",
         "2026-12-26",
@@ -21106,24 +21106,44 @@
           "carriedFrom": "dailyUpdates",
           "updatedOn": "2026-12-21",
           "sources": []
+        },
+        {
+          "foundOn": "2026-12-20",
+          "type": "schedule-change",
+          "ackId": "du-dec20-dec23-emily-hold",
+          "text": "EMILY cancellation/rescheduling remains UNCONFIRMED for DEC26 and JAN2. Contact Emily at emilystockhus@gmail.com /720-474-8925 or Tia at tia@testprepchicago.com and obtain acknowledgment before TOMORROW FRI DEC25 NOON /FRI JAN1 NOON Central24h deadlines. Today’s fresh calendars still retain both Saturday tutoring holds. The elapsedDec21 contact reminder and Dec23/Jan4 “Dom and Emily” holds do not prove cancellation, replacement or credit. Verify Jan4 noon purpose/format separately. No cancellation, message or payment made.",
+          "source": "Fresh Sabina calendar — Dom and Emily",
+          "sourceLink": "https://www.google.com/calendar/event?eid=XzYwcTMwYzFnNjBvMzBlMWk2MG80YWMxZzYwcmo4Z3BsODhyajJjMWg4NHMzNGg5ZzYwczMwYzFnNjBvMzBjMWc4Z3MzOGhoajYwcjM2aDlqNzEzNDhoMWc2NG8zMGMxZzYwbzMwYzFnNjBvMzBjMWc2MG8zMmMxZzYwbzMwYzFnOGwyazZnOW84Y3NqZ2MxcDZrcDRhZDlrNjkxNGFkaTI4Y28zNmM5aDhsMTRhZTFwODRyMCBzYWJpbmEuZmVycmFyYW11bGxpbkBt",
+          "relatedEvent": "",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Explicit source; receipt/coordination unresolved with no supported terminal cutoff.",
+          "actionDates": [
+            "2026-12-25",
+            "2026-12-26",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-04"
+          ],
+          "carriedFrom": "dailyUpdates",
+          "updatedOn": "2026-12-21",
+          "sources": []
         }
       ],
-      "updatedOn": "2026-12-21",
+      "updatedOn": "2026-12-25",
       "sources": []
     },
     {
       "foundOn": "2026-12-20",
       "type": "reminder",
       "ackId": "du-dec20-monday-parcel",
-      "text": "PACKAGE COVERAGE: six NEW distinct Amazon order confirmations datedDEC23: portable power, clothing and THREE separate fastener orders estimated TODAY THU DEC24; electronics estimated TUE DEC29. The three fastener emails share one thread but contain different order numbers—do not collapse them as duplicates. These are estimates, NOT delivery confirmations. Earlier electronic-components order is also estimatedDEC29; arrange local receipt under the revised traveling-party plan, without assuming everyone is away. Two earlier parcels were deliveredDEC22 but physical receipt remains unacknowledged; check Subscribe & Save tracking separately. No order changed; identifiers/payment details omitted.",
+      "text": "PACKAGE COVERAGE: two NEW household order confirmations datedDEC24 estimate SUN DEC27 (snacks/lab supplies) and TUE DEC29 (books). Two earlier electronics orders also estimateDEC29. Arrange local receipt under the revised traveling-party plan; do not assume everybody is away. Yesterday’s five estimatedDec24 orders have NO fresh delivery acknowledgment in this scan—check tracking/physical receipt rather than calling them delivered or reusing yesterday’s estimate as today’s. Earlier Dec22 deliveries and Subscribe & Save follow-up remain unresolved separately. No order/payment changed; identifiers omitted.",
       "source": "Ordered 1 item: Health Care",
       "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28fae953e2006a",
       "relatedEvent": "",
       "expiryPolicy": "keep",
-      "expiryBasis": "Explicit source; receipt/coordination unresolved with no supported terminal cutoff.",
+      "expiryBasis": "Explicit source and fresh calendars; unresolved coordination/receipt remains open with no supported resolution cutoff.",
       "actionDates": [
-        "2026-12-24",
-        "2026-12-25",
+        "2026-12-27",
         "2026-12-29"
       ],
       "carriedFrom": "dailyUpdates",
@@ -21275,6 +21295,95 @@
               "messageId": "1a2a12bcc8e8371d"
             }
           ]
+        },
+        {
+          "foundOn": "2026-12-20",
+          "type": "reminder",
+          "ackId": "du-dec20-monday-parcel",
+          "text": "PACKAGE COVERAGE: six NEW distinct Amazon order confirmations datedDEC23: portable power, clothing and THREE separate fastener orders estimated TODAY THU DEC24; electronics estimated TUE DEC29. The three fastener emails share one thread but contain different order numbers—do not collapse them as duplicates. These are estimates, NOT delivery confirmations. Earlier electronic-components order is also estimatedDEC29; arrange local receipt under the revised traveling-party plan, without assuming everyone is away. Two earlier parcels were deliveredDEC22 but physical receipt remains unacknowledged; check Subscribe & Save tracking separately. No order changed; identifiers/payment details omitted.",
+          "source": "Ordered 1 item: Health Care",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a28fae953e2006a",
+          "relatedEvent": "",
+          "expiryPolicy": "keep",
+          "expiryBasis": "Explicit source; receipt/coordination unresolved with no supported terminal cutoff.",
+          "actionDates": [
+            "2026-12-24",
+            "2026-12-25",
+            "2026-12-29"
+          ],
+          "carriedFrom": "dailyUpdates",
+          "sources": [
+            {
+              "source": "Ordered 1 item: Automotive",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29430dc3ff635e",
+              "messageId": "1a29430dc3ff635e"
+            },
+            {
+              "source": "Ordered 1 item: Household Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29648d85dbf65f",
+              "messageId": "1a29648d85dbf65f"
+            },
+            {
+              "source": "Ordered 1 item: 3D Printing Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a299093d199e412",
+              "messageId": "1a299093d199e412"
+            },
+            {
+              "source": "Shipped 1 item: 3D Printing Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a8b09136da41",
+              "messageId": "1a29a8b09136da41"
+            },
+            {
+              "source": "Shipped 1 item: Household Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29a5ecccb2f2e4",
+              "messageId": "1a29a5ecccb2f2e4"
+            },
+            {
+              "source": "Delivered 1 item: Household Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29f14538bdf91e",
+              "messageId": "1a29f14538bdf91e"
+            },
+            {
+              "source": "Delivered 1 item: 3D Printing Supplies",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a29f1452ef43d12",
+              "messageId": "1a29f1452ef43d12"
+            },
+            {
+              "source": "Ordered 1 item: Electronic Components",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a12bcc8e8371d",
+              "messageId": "1a2a12bcc8e8371d"
+            },
+            {
+              "source": "Ordered 1 item: Electronics",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a5bc8d81b91c2",
+              "messageId": "1a2a5bc8d81b91c2"
+            },
+            {
+              "source": "Ordered 1 item: Fasteners",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a4d7450f698ac",
+              "messageId": "1a2a4d7450f698ac"
+            },
+            {
+              "source": "Amazon order confirmation",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a4d7450f698ac",
+              "messageId": "1a2a4d828b5ca0c3"
+            },
+            {
+              "source": "Amazon order confirmation",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a4d7450f698ac",
+              "messageId": "1a2a4f1ac1b1ad63"
+            },
+            {
+              "source": "Ordered 1 item: Clothing",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a46fb1dee4220",
+              "messageId": "1a2a46fb1dee4220"
+            },
+            {
+              "source": "Ordered 1 item: Portable Power",
+              "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a3d37ae4f31c4",
+              "messageId": "1a2a3d37ae4f31c4"
+            }
+          ]
         }
       ],
       "sources": [
@@ -21347,8 +21456,19 @@
           "source": "Ordered 1 item: Portable Power",
           "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a3d37ae4f31c4",
           "messageId": "1a2a3d37ae4f31c4"
+        },
+        {
+          "source": "Ordered 1 item: Books",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a845e38ac572e",
+          "messageId": "1a2a845e38ac572e"
+        },
+        {
+          "source": "Ordered 2 items: Snack Foods, Lab Supplies",
+          "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a83a7d9bc2cd1",
+          "messageId": "1a2a83a7d9bc2cd1"
         }
-      ]
+      ],
+      "updatedOn": "2026-12-25"
     },
     {
       "foundOn": "2026-12-18",
@@ -23193,6 +23313,52 @@
   ],
   "dailyUpdates": [
     {
+      "foundOn": "2026-12-25",
+      "type": "new-event",
+      "ackId": "du-dec25-scouts-lockin",
+      "text": "OPTIONAL SHS Scouts Overnight Lock In announced for SAT JAN16. No start/end time, location, eligibility, signup or packing requirements supplied; ask the troop/school before committing. Absent from all seven calendars in a fresh Jan16–17 check. [Add to Calendar — date-only placeholder, verify overnight end](https://calendar.google.com/calendar/render?action=TEMPLATE&text=OPTIONAL+SHS+Scouts+Overnight+Lock+In+%E2%80%94+verify+details&dates=20270116%2F20270117&ctz=America%2FChicago&details=SHS+Dec24+newsletter+announces+Scouts+Overnight+Lock+In+Saturday+January16%2C2027.+Start%2Fend+time%2C+location%2C+eligibility%2C+registration+and+equipment+are+NOT+supplied.+This+is+a+DATE-ONLY+planning+placeholder%2C+NOT+an+all-day+commitment+or+verified+duration.+Confirm+overnight+end+and+adult+coverage+before+saving.+Source%3A+https%3A%2F%2Fmail.google.com%2Fmail%2Fu%2F%3Fauthuser%3Dben.schmuck%2540gmail.com%23all%2F1a2a8caed5dd23a9). ⚠️ Adult coverage: Sabina’s Jan14–18 Sioux City trip spans this date; Dominic already has the8am actual admissions test and later tutoring/Italian holds. No timed overlap can be established for the lock-in without its hours; confirm participation and transport rather than assume attendance.",
+      "source": "Merry Christmas from SHS!",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a8caed5dd23a9",
+      "relatedEvent": "",
+      "expiryPolicy": "keep",
+      "expiryBasis": "Explicit source; unresolved planning has no confirmed terminal cutoff.",
+      "eventStartDate": "2027-01-16",
+      "actionDates": [
+        "2027-01-16"
+      ]
+    },
+    {
+      "foundOn": "2026-12-25",
+      "type": "reminder",
+      "ackId": "du-dec25-copilot-migration",
+      "text": "OPTIONAL data-preservation task: if Ben wants to retain prior Copilot history/content, Microsoft says sign in to the CURRENT Copilot experience with the same Microsoft account by THU DEC31,2026; unmigrated content cannot be migrated after that date. Open Copilot directly through the known app/site rather than an unverified email link. No sign-in, migration or account change performed.",
+      "source": "Your Copilot experience is changing. Here's what to do.",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2a86c6c424be57",
+      "relatedEvent": "",
+      "expiryPolicy": "dated",
+      "expiryBasis": "Explicit source states terminal action/reopening date; inclusive Chicago date.",
+      "expiresOn": "2026-12-31",
+      "actionDates": [
+        "2026-12-31"
+      ]
+    },
+    {
+      "foundOn": "2026-12-25",
+      "type": "schedule-change",
+      "ackId": "du-dec25-ventra-notices",
+      "text": "VENTRA operational notice: delayed emails for OLD account activity may have been sent in error; a newly received account-update/PIN/order notice is not necessarily a new transaction. Verify any unfamiliar activity directly in Ventra rather than dismissing it automatically. Customer call center AND service center are CLOSED TODAY DEC25, reopening SAT DEC26; support877-669-8368. This is NOT a transit-service cancellation.",
+      "source": "Ventra Email Notification Delay",
+      "sourceLink": "https://mail.google.com/mail/u/?authuser=ben.schmuck%40gmail.com#all/1a2aa06f508e2b70",
+      "relatedEvent": "",
+      "expiryPolicy": "dated",
+      "expiryBasis": "Explicit source states terminal action/reopening date; inclusive Chicago date.",
+      "expiresOn": "2026-12-26",
+      "actionDates": [
+        "2026-12-25",
+        "2026-12-26"
+      ]
+    },
+    {
       "foundOn": "2026-12-24",
       "type": "what-to-bring",
       "ackId": "du-dec24-weather",
@@ -24465,7 +24631,7 @@
     ]
   },
   "sourceCoverageNotice": "Fresh Dec21 weekly snapshot: eight calendars,40 fully paginated queries of≤14days,through Feb21 inclusive;25 school/newsletter full bodies,60day linked Drive discovery,focused linked-page/attachment text review. Broad event/social mail was relevance-filtered,not exhaustively inspected. Weekly dailyUpdates reset as requested by moving all82 original rows into normal intel/history with their identities; expiry is archival,not Done. Holiday recurrences are unconfirmed. No SMS attempt or email.",
-  "lastRefreshedAt": "2026-12-24T07:04:21-06:00",
+  "lastRefreshedAt": "2026-12-25T07:06:15-06:00",
   "pageMaintainedAt": "2026-12-21T07:12:57-06:00",
   "lifecycleVersion": 1,
   "sourceHistory": [
